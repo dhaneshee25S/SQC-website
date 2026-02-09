@@ -118,15 +118,3 @@ SQC – Quantum Computing Club
 📜 License
 
 This project is open-source and available for educational and club use.
-
-If you want, I can:
-
-✨ Shorten this README
-
-🧾 Make it more academic
-
-🏆 Make it GitHub showcase level
-
-🌐 Add deployment steps
-
-Just tell me 👍
